@@ -1,0 +1,485 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="آفاق الابتكار: منصة تعليمية للتعرف على الذكاء الاصطناعي والابتكار والتقنيات الحديثة.">
+<title>آفاق الابتكار | الذكاء الاصطناعي والابتكار</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #F1F8F1;
+    --green: #2E8B57;
+    --dark-green: #175C3A;
+    --light-green: #DDF2E1;
+    --white: #FFFFFF;
+    --text: #294B35;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.9;
+}
+
+header {
+    background: white;
+    padding: 16px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #174b2910;
+}
+
+.logo {
+    color: var(--green);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: var(--dark-green);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #79BD8C;
+}
+
+.hero {
+    min-height: 540px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+    radial-gradient(circle at 50% 30%, #C5EACD, transparent 60%),
+    linear-gradient(135deg, #E4F4E6, #F8FCF8);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    color: var(--dark-green);
+    font-size: clamp(35px, 6vw, 62px);
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    color: #486653;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #2e8b5730;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--dark-green);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    color: #526B59;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #D8EBDD;
+    border-radius: 18px;
+    padding: 28px;
+    transition: 0.3s;
+    box-shadow: 0 5px 18px #245b3510;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: var(--green);
+    box-shadow: 0 12px 25px #245b3520;
+}
+
+.card h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #53695A;
+}
+
+.alt {
+    background: var(--light-green);
+}
+
+.future-box {
+    background: white;
+    border: 1px solid #CBE6D1;
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 950px;
+    margin: auto;
+    box-shadow: 0 8px 25px #245b3510;
+}
+
+.future-box h3 {
+    color: var(--green);
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.future-box ul {
+    padding-right: 25px;
+}
+
+.future-box li {
+    margin: 10px 0;
+}
+
+.interactive {
+    text-align: center;
+}
+
+.question-box {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    border: 1px solid #BBDCC3;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 5px 20px #245b3510;
+}
+
+.question-box h3 {
+    color: var(--dark-green);
+    margin-bottom: 20px;
+}
+
+#answer {
+    margin-top: 20px;
+    color: var(--green);
+    font-weight: bold;
+}
+
+.contact {
+    text-align: center;
+    background: #DDF2E1;
+}
+
+footer {
+    background: #174B30;
+    text-align: center;
+    padding: 25px;
+    color: white;
+}
+
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✦ آفاق الابتكار</div>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#about">عن الموقع</a>
+        <a href="#ai">الذكاء الاصطناعي</a>
+        <a href="#innovation">الابتكار</a>
+        <a href="#future">المستقبل</a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>مرحباً بك في <span>آفاق الابتكار</span></h1>
+        <p>
+            اكتشف عالماً تتلاقى فيه المعرفة والتكنولوجيا،
+            حيث يصنع الذكاء الاصطناعي والابتكار ملامح المستقبل.
+        </p>
+        <a href="#about" class="btn">اكتشف المزيد ←</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">عن آفاق الابتكار</h2>
+    <p class="section-intro">
+        منصة تعليمية وتقنية تهدف إلى نشر المعرفة حول الذكاء الاصطناعي
+        والابتكار والتقنيات الحديثة، والتعريف بتطبيقاتها وتأثيرها
+        في مختلف مجالات الحياة.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>رؤيتنا</h3>
+            <p>المساهمة في بناء مستقبل يعتمد على المعرفة والإبداع والتكنولوجيا.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💡</div>
+            <h3>رسالتنا</h3>
+            <p>تبسيط المفاهيم التقنية وتشجيع التفكير الإبداعي والابتكار.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>أهدافنا</h3>
+            <p>نشر الوعي بالتقنيات الحديثة وتحفيز الأجيال على صناعة المستقبل.</p>
+        </div>
+    </div>
+</section>
+
+<section class="alt" id="ai">
+    <h2 class="section-title">الذكاء الاصطناعي</h2>
+    <p class="section-intro">
+        الذكاء الاصطناعي هو مجال من علوم الحاسوب يهدف إلى تطوير أنظمة
+        تستطيع تنفيذ مهام تتطلب عادةً قدرات بشرية مثل التعلم والتحليل
+        والتعرف على الأنماط.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🧠</div>
+            <h3>التعلم الآلي</h3>
+            <p>تقنيات تمكّن الأنظمة من التعلم من البيانات واكتشاف الأنماط.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">👁️</div>
+            <h3>الرؤية الحاسوبية</h3>
+            <p>تمكين الحاسوب من تحليل الصور والفيديو والتعرف على محتوياتها.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💬</div>
+            <h3>معالجة اللغة الطبيعية</h3>
+            <p>تقنيات تساعد الحاسوب على فهم اللغة البشرية والتعامل معها.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>الروبوتات الذكية</h3>
+            <p>أنظمة تجمع بين البرمجة والاستشعار والذكاء الاصطناعي لتنفيذ المهام.</p>
+        </div>
+    </div>
+</section>
+
+<section id="innovation">
+    <h2 class="section-title">الابتكار والتقنيات الحديثة</h2>
+    <p class="section-intro">
+        الابتكار هو تحويل الأفكار الجديدة إلى حلول أو منتجات
+        أو خدمات تقدم قيمة وتساعد في حل المشكلات.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>إنترنت الأشياء</h3>
+            <p>ربط الأجهزة بالإنترنت لتبادل البيانات وتنفيذ المهام الذكية.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🥽</div>
+            <h3>الواقع الافتراضي</h3>
+            <p>إنشاء بيئات رقمية تفاعلية تحاكي عوالم وتجارب مختلفة.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>الطاقة المتجددة</h3>
+            <p>الاستفادة من مصادر طبيعية مثل الشمس والرياح لإنتاج الطاقة.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧬</div>
+            <h3>التقنيات الحيوية</h3>
+            <p>استخدام العلوم والتكنولوجيا لتطوير حلول في الطب والزراعة والصناعة.</p>
+        </div>
+    </div>
+</section>
+
+<section class="alt">
+    <h2 class="section-title">تطبيقات الذكاء الاصطناعي</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🏥 الطب</h3>
+            <p>المساعدة في تحليل الصور الطبية ودعم الأبحاث والتشخيص.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 التعليم</h3>
+            <p>تقديم تجارب تعليمية تفاعلية ومساعدة الطلاب على التعلم.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏭 الصناعة</h3>
+            <p>تحسين جودة الإنتاج والتنبؤ بالأعطال وتنظيم العمليات.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 البيئة</h3>
+            <p>تحليل البيانات البيئية ومتابعة التغيرات ودعم الاستدامة.</p>
+        </div>
+    </div>
+</section>
+
+<section id="future">
+    <h2 class="section-title">نحو مستقبل أكثر ابتكاراً</h2>
+
+    <div class="future-box">
+        <h3>كيف ستتغير حياتنا؟</h3>
+        <p>
+            تتطور التقنيات الحديثة باستمرار، وتفتح آفاقاً جديدة
+            أمام الإنسان لتطوير أساليب العمل والتعلم والبحث العلمي.
+        </p>
+
+        <ul>
+            <li>تطوير حلول طبية أكثر دقة وكفاءة.</li>
+            <li>تحسين جودة التعليم والوصول إلى المعرفة.</li>
+            <li>إنشاء مدن أكثر ذكاءً واستدامة.</li>
+            <li>تطوير وسائل نقل وتقنيات أكثر كفاءة.</li>
+            <li>دعم الأبحاث العلمية والاكتشافات الجديدة.</li>
+        </ul>
+    </div>
+</section>
+
+<section class="interactive">
+    <h2 class="section-title">اختبر معلوماتك التقنية</h2>
+    <p class="section-intro">هل تعرف ما المقصود بالذكاء الاصطناعي؟</p>
+
+    <div class="question-box">
+        <h3>ما الهدف الأساسي من الذكاء الاصطناعي؟</h3>
+
+        <button class="btn" onclick="checkAnswer(false)">
+            تخزين الملفات فقط
+        </button>
+
+        <button class="btn" onclick="checkAnswer(true)">
+            تطوير أنظمة تحاكي بعض القدرات الذكية
+        </button>
+
+        <button class="btn" onclick="checkAnswer(false)">
+            زيادة سرعة الإنترنت
+        </button>
+
+        <p id="answer"></p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">تواصل معنا</h2>
+    <p>نؤمن أن كل فكرة عظيمة تبدأ بسؤال، وكل ابتكار يبدأ بخطوة.</p>
+    <p>آفاق الابتكار – المعرفة اليوم، وصناعة المستقبل غداً.</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 آفاق الابتكار | جميع الحقوق محفوظة</p>
+    <p>الذكاء الاصطناعي والابتكار والتقنيات الحديثة</p>
+</footer>
+
+<script>
+function checkAnswer(correct) {
+    const answer = document.getElementById("answer");
+
+    if (correct) {
+        answer.textContent = "إجابة صحيحة! أحسنت، أنت مبتكر المستقبل 🌟";
+    } else {
+        answer.textContent = "إجابة غير صحيحة، حاول مرة أخرى!";
+    }
+}
+</script>
+
+</body>
+</html>
